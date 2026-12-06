@@ -654,7 +654,7 @@
 			(uuid "f3f2a268-6bdc-4631-a65a-b429bb10ea9b")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R0805_L2.0-W1.3-H0.6.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -890,7 +890,7 @@
 			(uuid "60e787dd-badd-463a-a53f-a39144a1eefb")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R0805_L2.0-W1.3-H0.6.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1126,7 +1126,7 @@
 			(uuid "813f3349-c231-40ee-a164-ed3a4a8f8517")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R0805_L2.0-W1.3-H0.6.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1362,7 +1362,7 @@
 			(uuid "d97bab6e-a827-4548-acd8-c71aa30da442")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R0805_L2.0-W1.3-H0.6.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2309,7 +2309,7 @@
 			(uuid "4bbba2b2-9e90-4d5e-b4c8-458de3d0a47a")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R0805_L2.0-W1.3-H0.6.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2545,7 +2545,7 @@
 			(uuid "4c002930-ec17-413d-b4f6-ca89b86ebff6")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R0805_L2.0-W1.3-H0.6.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3887,7 +3887,7 @@
 			(uuid "318dde1b-a66d-4b28-bbfb-72e571d4acfc")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/C0805_L2.0-W1.3-H1.3.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4123,7 +4123,7 @@
 			(uuid "a125a63d-5d1b-4909-9480-c1114f57fa3c")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R0805_L2.0-W1.3-H0.6.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5213,7 +5213,7 @@
 			(uuid "92a6cca4-85c4-40d5-91fd-2723d5e070d9")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/SOD-123FL_L2.8-W1.8-LS3.7-R-RD.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/D_SOD-123F.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5494,7 +5494,7 @@
 			(uuid "8805fc69-be90-4004-82d3-0c9d5e1dc553")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/C0805_L2.0-W1.3-H1.3.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5730,7 +5730,7 @@
 			(uuid "2d4280b0-c2ce-49ae-897b-605481bf8d40")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R0805_L2.0-W1.3-H0.6.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6151,7 +6151,7 @@
 			(uuid "bf435d67-e252-4885-91b3-c83277535a18")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/SOIC-8_L4.9-W3.9-H1.7-LS6.0-P1.27.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6159,7 +6159,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -6539,7 +6539,7 @@
 			(uuid "08cb9682-9e58-463a-b565-976f0013374f")
 		)
 		(embedded_fonts no)
-		(model "bibliotecas/suma-v-0-rev-a.3dshapes/SOD-123FL_L2.8-W1.8-LS3.7-R-RD.wrl"
+		(model "bibliotecas/suma-v-0-rev-a.3dshapes/D_SOD-123F.step"
 			(offset
 				(xyz 0 0 0)
 			)
