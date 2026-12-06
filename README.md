@@ -39,7 +39,7 @@ Arreglo de las placas rev-a ya armadas:
 
 ### Simulación
 
-rev-a y rev-b se pueden simular en KiCad (Inspeccionar → Simulador → Ejecutar). Los modelos están en `bibliotecas/spice/`: el TL072 (macro-modelo aproximado; para más precisión reemplazar por el modelo oficial de TI), el 1N5817, y modelos de los conectores para no agregar fuentes al esquemático. J4 se comporta como una fuente de ±12 V, J1-J3 como osciladores senoidales (J1: 5 Vpp a 220 Hz; J2 y J3 en 0 V; se cambian con `amplitud` y `frecuencia` en Sim.Params) y las salidas (J5 y J6 en rev-a, solo J5 en rev-b) como la entrada de 100k de otro módulo. La posición de cada potenciómetro se cambia con `pos` en Sim.Params (1 = horario completo, según el esquemático).
+rev-a y rev-b se pueden simular en KiCad (Inspeccionar → Simulador → Ejecutar). Los modelos están en el submódulo [popusintes-spice](https://github.com/piruetasxyz/popusintes-spice), compartido entre los módulos de popusintes: el TL072 y el 1N5817W (modelos propios, escritos a partir de sus hojas de datos; cada archivo explica de dónde sale cada parámetro), y modelos de los conectores para no agregar fuentes al esquemático. J4 se comporta como una fuente de ±12 V, J1-J3 como osciladores senoidales (J1: 5 Vpp a 220 Hz; J2 y J3 en 0 V; se cambian con `amplitud` y `frecuencia` en Sim.Params) y las salidas (J5 y J6 en rev-a, solo J5 en rev-b) como la entrada de 100k de otro módulo. La posición de cada potenciómetro se cambia con `pos` en Sim.Params (1 = horario completo, según el esquemático).
 
 La simulación muestra el circuito tal como está en el esquemático (que funciona: 4.95 Vpp con el potenciómetro al máximo). Para reproducir cómo quedó armada rev-a, cambiar Sim.Pins de D1 y D2 a `1=A 2=K` e invertir `pos` en los potenciómetros.
 
@@ -57,6 +57,7 @@ En [hardware/suma-v-0-rev-b](./hardware/suma-v-0-rev-b):
 - Todo renombrado de rev-a a rev-b, incluida la carpeta de los gerbers ([hardware/suma-v-0-rev-b-fab](./hardware/suma-v-0-rev-b-fab)), para no pisar los archivos de rev-a.
 - Panel en [panel/suma-v-0-rev-b](./panel/suma-v-0-rev-b), con los agujeros de los potenciómetros y jacks en las mismas posiciones que la placa.
 - Simulada antes de fabricar (ngspice, 2026-11-11, con el netlist exportado del esquemático): rieles en ±11.84 V, consumo de 2.6 mA por riel; con J1 a 5 Vpp la salida da 4.95 Vpp con RV1 al máximo, 1.98 Vpp a la mitad y 0 V al mínimo; con las tres entradas a 5 Vpp, 13.6 Vpp sin recortar; con las tres a 10 Vpp recorta en ±10.1 V, como es de esperar del TL072 con ±12 V. Con D1 y D2 invertidos se reproduce la falla de rev-a (rieles en ±1.5 V, 0.59 Vpp de salida).
+- Simulada de nuevo en diciembre 2026, con los modelos propios del TL072 y del 1N5817W que reemplazaron a los anteriores: rieles en ±11.80 V, consumo de 2.7 mA por riel; 4.95 Vpp, 1.98 Vpp y 0 V con RV1 al máximo, a la mitad y al mínimo; 13.6 Vpp con las tres entradas a 5 Vpp; recorte en ±10.3 V con las tres a 10 Vpp. Con D1 y D2 invertidos los rieles caen a ±1.4 V, como en la placa medida, pero la salida da 0.25 Vpp en vez del ~1 Vpp medido: bajo ±2.25 V el TL072 está fuera de su rango de operación y la hoja de datos no dice cómo se comporta, así que el modelo de ese tramo está calibrado con la medición de los rieles y no reproduce la salida.
 - BOM y CPL generados con [pcba-jlcpcb](https://github.com/piruetasxyz/pcba-jlcpcb), corriendo `generar_pcba.py --output ../suma-v-0-rev-b-pcba/suma-v-0-rev-b` desde `hardware/suma-v-0-rev-b`.
 
 ### Pendiente para una próxima revisión
@@ -65,12 +66,13 @@ En [hardware/suma-v-0-rev-b](./hardware/suma-v-0-rev-b):
 
 ## Estructura del repositorio
 
-- [hardware/suma-v-0-rev-b](./hardware/suma-v-0-rev-b): proyecto de KiCad (esquemático y placa) de la revisión actual, los archivos fuente del diseño. Sus [bibliotecas](./hardware/suma-v-0-rev-b/bibliotecas) incluyen símbolos, huellas y modelos 3D, la biblioteca propia `popusintes` con las huellas corregidas del diodo y del potenciómetro, y los modelos SPICE en `spice/`. Van en el repositorio para que el proyecto de KiCad se abra sin instalar bibliotecas adicionales.
+- [hardware/suma-v-0-rev-b](./hardware/suma-v-0-rev-b): proyecto de KiCad (esquemático y placa) de la revisión actual, los archivos fuente del diseño. Sus [bibliotecas](./hardware/suma-v-0-rev-b/bibliotecas) incluyen símbolos, huellas y modelos 3D, la biblioteca propia `popusintes` con las huellas corregidas del diodo y del potenciómetro. Van en el repositorio para que el proyecto de KiCad se abra sin instalar bibliotecas adicionales.
 - [hardware/suma-v-0-rev-b-fab](./hardware/suma-v-0-rev-b-fab): gerbers y archivos de taladrado para fabricar la placa de la revisión actual.
 - [hardware/suma-v-0-rev-b-pcba](./hardware/suma-v-0-rev-b-pcba): lista de componentes y archivo de posiciones para armado en JLCPCB de la revisión actual.
 - [hardware/suma-v-0-rev-a](./hardware/suma-v-0-rev-a), [hardware/suma-v-0-rev-a-fab](./hardware/suma-v-0-rev-a-fab) y [hardware/suma-v-0-rev-a-pcba](./hardware/suma-v-0-rev-a-pcba): revisión anterior, con los diodos y los potenciómetros al revés.
 - [panel/suma-v-0-rev-b](./panel/suma-v-0-rev-b): archivos fuente de OpenSCAD del panel, con los agujeros de los potenciómetros y jacks de la placa rev-b. Se abre [suma.scad](./panel/suma-v-0-rev-b/suma.scad); la versión grabada en el panel está en [versiones.scad](./panel/suma-v-0-rev-b/versiones.scad).
 - [terceros/popusintes-cajas-paneles](https://github.com/piruetasxyz/popusintes-cajas-paneles): submódulo de git con las constantes eurorack y las funciones y módulos de OpenSCAD compartidos entre las cajas y paneles de popusintes. Para clonar el repositorio con el submódulo: `git clone --recursive https://github.com/piruetasxyz/suma.git`, o `git submodule update --init` si ya estaba clonado.
+- [terceros/popusintes-spice](https://github.com/piruetasxyz/popusintes-spice): submódulo de git con los modelos SPICE compartidos entre los módulos de popusintes, que usan los campos `Sim.Library` del esquemático (con la ruta `../../terceros/popusintes-spice/`). Se clona junto con el otro submódulo.
 - [docs](./docs): documentación, publicada en <https://piruetas.xyz/suma/>. Las capturas del esquemático y de la placa, y la tabla de Bill of materials, las genera [kicad-retrata](https://github.com/piruetasxyz/kicad-retrata) en cada push (ver [kicad-retrata.yml](./kicad-retrata.yml)).
 - [LICENSES](./LICENSES): textos completos de las licencias.
 
@@ -99,6 +101,7 @@ suma es (c) 2026 piruetas SpA / Aarón Montoya-Moraga.
 - Panel (`panel/`): [CC-BY-SA-4.0](./LICENSES/CC-BY-SA-4.0.txt).
 - Documentación (`docs/`): [CC-BY-SA-4.0](./LICENSES/CC-BY-SA-4.0.txt).
 - Biblioteca compartida (`terceros/popusintes-cajas-paneles`): submódulo con su propia licencia, MIT.
+- Modelos SPICE (`terceros/popusintes-spice`): submódulo con su propia licencia, CERN-OHL-P-2.0.
 - El nombre, logo y marca de piruetas no están cubiertos por estas licencias: ver [LicenseRef-piruetas-branding](./LICENSES/LicenseRef-piruetas-branding.txt).
 
 Ver [LICENSE.md](./LICENSE.md) para los detalles. El repositorio sigue la especificación [REUSE](https://reuse.software/).

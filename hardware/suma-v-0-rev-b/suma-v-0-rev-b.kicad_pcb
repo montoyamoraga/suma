@@ -182,7 +182,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/eurorack.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/eurorack.lib"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1308,7 +1308,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/eurorack.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/eurorack.lib"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2192,7 +2192,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/eurorack.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/eurorack.lib"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3472,7 +3472,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/eurorack.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/eurorack.lib"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3870,7 +3870,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/1n5817.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/1n5817.lib"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4306,7 +4306,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/1n5817.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/1n5817.lib"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5994,7 +5994,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/tl072.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/tl072.lib"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6475,7 +6475,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/eurorack.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/eurorack.lib"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
