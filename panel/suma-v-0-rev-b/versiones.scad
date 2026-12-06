@@ -33,3 +33,12 @@ SUMA_JACK_REBAJE_HONDO = SUMA_PANEL_PROFUNDIDAD - (PANEL_PROFUNDIDAD - JACK_REBA
 // se doble (rigidez ~2x, crece con el cubo del espesor). el rebaje de
 // los jacks pasa de 1.2 a 1.8 mm de hondo, asi la zona del jack sigue
 // en 1.2 mm y la tuerca alcanza la misma rosca
+//
+// noviembre 2026: el stl se exporta con la cara frontal contra la cama
+// (giro de 180 grados en torno al eje y en suma.scad), para que el
+// frente tenga la textura de la cama. la geometria no cambia
+//
+// diciembre 2026: el stl vuelve a exportarse con la cara frontal hacia
+// arriba. con el frente contra la cama, el techo de los rebajes de los
+// jacks quedaba en voladizo: un anillo de ~1.9 mm de ancho sobre el
+// aire, justo donde apoya la tuerca. la geometria no cambia
