@@ -3548,7 +3548,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/eurorack.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/eurorack.lib"
 			(at 34.29 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4088,7 +4088,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/eurorack.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/eurorack.lib"
 			(at 189.23 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5086,7 +5086,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/tl072.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/tl072.lib"
 			(at 133.35 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5317,7 +5317,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/1n5817.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/1n5817.lib"
 			(at 90.17 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5634,7 +5634,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/tl072.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/tl072.lib"
 			(at 109.22 127 0)
 			(hide yes)
 			(show_name no)
@@ -6450,7 +6450,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/eurorack.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/eurorack.lib"
 			(at 34.29 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -6666,7 +6666,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/eurorack.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/eurorack.lib"
 			(at 54.61 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -7214,7 +7214,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/1n5817.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/1n5817.lib"
 			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7349,7 +7349,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/tl072.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/tl072.lib"
 			(at 152.4 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7751,7 +7751,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "bibliotecas/spice/eurorack.lib"
+		(property "Sim.Library" "../../terceros/popusintes-spice/eurorack.lib"
 			(at 34.29 102.87 0)
 			(hide yes)
 			(show_name no)
