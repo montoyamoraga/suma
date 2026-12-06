@@ -480,18 +480,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2907232"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "79970887-247e-47d5-8e5c-5bbab853c144")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C2907232"
 			(at 0 0 180)
 			(unlocked yes)
@@ -603,18 +591,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2907232"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "07255f6e-52cd-4a43-a24f-e39892310684")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -732,18 +708,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2907232"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6c2cf089-eee1-445d-9cf9-b8cd2884edb7")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C25611"
 			(at 0 0 90)
 			(unlocked yes)
@@ -855,18 +819,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2907232"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fec5216f-a376-4fcb-b128-a2c66d3fd3ed")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -1695,18 +1647,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2907232"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a39dc203-5f89-4ec5-8238-19635aac1561")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C25611"
 			(at 0 0 90)
 			(unlocked yes)
@@ -1818,18 +1758,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2907232"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4e26db50-3ffa-4c01-8bf3-9d9745f3cca0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -3008,18 +2936,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C77083"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fd1682f8-0de7-47fa-a6c7-f4a714475a7b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(unlocked yes)
@@ -3131,18 +3047,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2907232"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ff816efd-adeb-44dc-8bb3-ca997a5a155b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -3962,18 +3866,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C169541"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bff93a9f-cd71-4c6f-b5c4-1de0e98fe7e1")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C169541"
 			(at 0 0 0)
 			(unlocked yes)
@@ -4094,18 +3986,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C77083"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2ef6333f-253c-4efe-8363-5636544043e9")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(unlocked yes)
@@ -4220,18 +4100,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2907232"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c16542b6-5ae2-43d5-adb0-5efe77c04787")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC" "C25611"
 			(at 0 0 90)
 			(unlocked yes)
@@ -4343,18 +4211,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C67640"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f87d5047-aef0-4747-a24e-aa341e1dd036")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -4533,18 +4389,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C169541"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "99aba96f-55ef-4e3c-9c7d-b2347edde9af")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
