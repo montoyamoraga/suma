@@ -21,19 +21,19 @@ concurrency:
 jobs:
   # Genera el video del render 3D de la placa girando, con el estilo estándar
   # de popusintes, y hace commit si cambia. El estilo y los pasos están en
-  # https://github.com/piruetasxyz/popusintes/blob/main/.github/workflows/girar-placa.yml
-  girar:
+  # https://github.com/piruetasxyz/popusintes/blob/main/.github/workflows/video-popusintes.yml
+  video:
     if: github.repository == 'piruetasxyz/suma'
-    uses: piruetasxyz/popusintes/.github/workflows/girar-placa.yml@main
+    uses: piruetasxyz/popusintes/.github/workflows/video-popusintes.yml@main
     secrets: inherit
 
   construir:
-    needs: girar
+    needs: video
     if: github.repository == 'piruetasxyz/suma'
     runs-on: ubuntu-latest
     steps:
       # Se clona la punta de la rama, no el commit que disparó la corrida,
-      # para incluir el video que girar pudo haber agregado; si no, el push
+      # para incluir el video que el job video pudo haber agregado; si no, el push
       # de kicad-retrata sería rechazado.
       - name: Clonar repositorio
         uses: actions/checkout@v7
